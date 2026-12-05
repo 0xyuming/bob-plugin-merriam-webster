@@ -1,0 +1,16 @@
+{
+  "identifier": "local.merriam.webster.dictionary",
+  "version": "0.1.0",
+  "category": "translate",
+  "name": "Merriam-Webster Dictionary",
+  "summary": "English dictionary for academic reading, powered by Merriam-Webster's Collegiate® and Learner's Dictionaries.",
+  "minBobVersion": "1.21.0",
+  "options": [
+    {"identifier":"dictionary","type":"menu","title":"Dictionary source","defaultValue":"collegiate","menuValues":[{"title":"Collegiate only (Default)","value":"collegiate"},{"title":"Learner's only","value":"learners"},{"title":"Both · Collegiate + Learner's","value":"both"}]},
+    {"identifier":"apiKey","type":"text","title":"Collegiate API Key","textConfig":{"type":"secure","placeholderText":"Enter your own API key"}},
+    {"identifier":"learnersApiKey","type":"text","title":"Learner's API Key","textConfig":{"type":"secure","placeholderText":"Enter Learner's API key (optional)"}},
+    {"identifier":"layout","type":"menu","title":"Display style","defaultValue":"rich","menuValues":[{"title":"Rich · Markdown","value":"rich"},{"title":"Native · Bob dictionary","value":"native"}]},
+    {"identifier":"detail","type":"menu","title":"Definition detail","defaultValue":"compact","menuValues":[{"title":"Compact · up to 5 senses per entry","value":"compact"},{"title":"Extended · up to 20 senses per entry","value":"extended"}]},
+    {"identifier":"examples","type":"menu","title":"Usage examples","defaultValue":"on","menuValues":[{"title":"Show","value":"on"},{"title":"Hide","value":"off"}]}
+  ]
+}
